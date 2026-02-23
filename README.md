@@ -11,3 +11,7 @@ Render dynamic table data using .map()
 Use React Hooks (useState, useEffect)
 
 Structure code in a clean and interview-ready manner
+
+
+
+***API*** : https://jsonplaceholder.typicode.com/users
